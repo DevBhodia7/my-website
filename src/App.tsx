@@ -1,5 +1,5 @@
 ﻿import { useEffect, useState } from 'react'
-import PrismaticSlats from '@/components/PrismaticSlats/PrismaticSlats'
+import DitherWave from '@/components/DitherWave/DitherWave'
 import wall from './photos.html?raw'
 
 function useReveal() {
@@ -63,16 +63,16 @@ export default function App() {
 
       <main>
         <section id="top" className="relative min-h-[82vh] md:min-h-[88vh] flex items-center overflow-hidden">
-          <PrismaticSlats
+          <DitherWave
             className="absolute inset-0"
             backgroundColor="#070708"
-            colors={['#5B4FFF', '#D042FF']}
-            angle={31} flutes={8} refraction={4} aberration={0.61} softness={0.5}
-            wave={0.06} waveFrequency={1.5} highlight={0.12} highlightSoftness={0.3}
-            lightAngle={-90} radius={6.5} momentum={13} intensity={1} trail={1}
-            grain={0.05} speed={1} interactive
+            color="#5227FF"
+            highlightColor="#FFFFFF"
+            pixelSize={2.5} scale={4} sharpness={4} intensity={2} speed={1} interactive
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[var(--color-bg)]/20 via-[var(--color-bg)]/30 to-[var(--color-bg)] pointer-events-none" />
+          <div className="absolute inset-0 bg-[var(--color-bg)]/45 md:hidden pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-bg)]/80 via-[var(--color-bg)]/35 to-transparent pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[var(--color-bg)] pointer-events-none" />
           <div className="relative w-full max-w-[1120px] mx-auto px-5 md:px-7 py-16 md:py-20 pointer-events-none">
             <div className="rise text-[12px] md:text-[13px] tracking-[.14em] uppercase text-[var(--color-ink-2)] mb-5 md:mb-7">Dubai · BEng Computer and Autonomous Systems · 2027</div>
             <h1 className="rise [animation-delay:.12s] font-serif text-[clamp(40px,8vw,96px)] leading-[.98] tracking-tight mb-6 max-w-[14ch]">
