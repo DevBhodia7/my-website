@@ -1,32 +1,27 @@
-# React + TypeScript + Vite
+# devbhodia.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Source for my portfolio site, **[devbhodia.com](https://devbhodia.com)**: who I am, where I have worked, selected projects and recognition.
 
-Currently, two official plugins are available:
+Built with React 19, TypeScript, Vite and Tailwind CSS, with shadcn/ui components. Deployed on Vercel from the `main` branch.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run it locally
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev       # start the dev server
+npm run build     # type-check and build to dist/
+npm run lint      # oxlint
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `src/App.tsx` | The single page: hero, about, experience, projects, recognition and contact sections |
+| `src/components/` | The animated hero backgrounds and shared UI components |
+| `src/photos.html` | The photo wall in the recognition section |
+| `public/` | Static files, including my CV |
+
+---
+
+Dev Bhodia · [devbhodia.com](https://devbhodia.com)
